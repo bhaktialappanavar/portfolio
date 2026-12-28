@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a Computer Science graduate and aspiring software developer.">
+  <title>Bhakti Alappanavar Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="assets/script.js"></script>
+</head>
+<body>
+  <main class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="profile">
+        <div class="avatar-wrap">
+          <img src="assets/profile.jpg" alt="Portrait of Your Name" class="avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="avatar-fallback"><i data-lucide="user-round"></i></div>
+        </div>
+        <h1 class="profile-name">Your Name</h1>
+        <p class="role-chip">Python Full Stack Developer</p>
+        <p class="role-sub">Software Engineer · Data Analyst</p>
+      </div>
+
+      <div class="sidebar-rule"></div>
+      <div class="contact-list">
+        <div class="contact-row">
+          <span class="contact-icon"><i data-lucide="mail"></i></span>
+          <div><small>EMAIL</small><a href="mailto:your.email@example.com">your.email@example.com</a></div>
+        </div>
+        <div class="contact-row">
+          <span class="contact-icon"><i data-lucide="map-pin"></i></span>
+          <div><small>LOCATION</small><span>Bengaluru, India</span></div>
+        </div>
+        <div class="contact-row">
+          <span class="contact-icon"><i data-lucide="graduation-cap"></i></span>
+          <div><small>EDUCATION</small><span>BE · Computer Science</span></div>
+        </div>
+      </div>
+      <div class="sidebar-rule"></div>
+      <div class="socials" aria-label="Social media links">
+        <a href="https://github.com/yourusername" target="_blank" rel="noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="mailto:your.email@example.com" aria-label="Email"><i data-lucide="mail"></i></a>
+        <a href="https://leetcode.com/yourusername/" target="_blank" rel="noreferrer" aria-label="LeetCode"><i data-lucide="code-2"></i></a>
+      </div>
+      <button class="sidebar-toggle" id="sidebarToggle" aria-expanded="false">
+        <span>Show Contacts</span><i data-lucide="chevron-down"></i>
+      </button>
+    </aside>
+
+    <section class="main-panel">
+      <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-brand">PORTFOLIO<span>.</span></div>
+        <div class="nav-links">
+          <button class="nav-link active" data-page="about">About</button>
+          <button class="nav-link" data-page="resume">Resume</button>
+          <button class="nav-link" data-page="projects">Projects</button>
+          <button class="nav-link" data-page="skills">Skills</button>
+          <button class="nav-link" data-page="contact">Contact</button>
+        </div>
+        <a class="nav-cta" href="mailto:your.email@example.com">Let's talk <i data-lucide="arrow-up-right"></i></a>
+      </nav>
+
+      <div class="page-wrap">
+        <!-- ABOUT -->
+        <article class="page active" id="about">
+          <header class="page-heading">
+            <div><p class="eyebrow">GET TO KNOW ME</p><h2>About <em>me.</em></h2></div>
+            <span class="heading-mark">01 / 05</span>
+          </header>
+          <section class="intro-block reveal">
+            <p class="intro-lead">A computer science graduate who enjoys turning ideas into useful, well-built software.</p>
+            <p>I’m an aspiring software developer with a foundation in Python, web development and databases. I enjoy building practical applications, learning how systems work and solving problems through code. I’m currently looking for an entry-level opportunity where I can contribute, learn from a team and grow as an engineer.</p>
+          </section>
+
+          <section class="section-block">
+            <div class="section-title"><span class="section-kicker">01</span><h3>What I work with</h3></div>
+            <div class="service-grid">
+              <div class="service-card reveal"><span class="service-icon"><i data-lucide="panels-top-left"></i></span><div><h4>Web Development</h4><p>Building responsive interfaces and full-stack web applications.</p></div></div>
+              <div class="service-card reveal"><span class="service-icon"><i data-lucide="code-2"></i></span><div><h4>Python Development</h4><p>Writing clean Python code, backend logic and REST APIs.</p></div></div>
+              <div class="service-card reveal"><span class="service-icon"><i data-lucide="database"></i></span><div><h4>Data & Databases</h4><p>Working with SQL, data preparation and visualisation.</p></div></div>
+              <div class="service-card reveal"><span class="service-icon"><i data-lucide="brain-circuit"></i></span><div><h4>Problem Solving</h4><p>Practising DSA and applying logical thinking to coding challenges.</p></div></div>
+            </div>
+          </section>
+
+          <section class="section-block">
+            <div class="section-title"><span class="section-kicker">02</span><h3>Currently focused on</h3></div>
+            <div class="focus-strip reveal">
+              <span class="status-dot"></span>
+              <div><strong>Open to entry-level opportunities</strong><p>Python Full Stack · Software Engineer · Data Analyst</p></div>
+              <span class="focus-label">2026 GRADUATE</span>
+            </div>
+          </section>
+        </article>
+
+        <!-- RESUME -->
+        <article class="page" id="resume">
+          <header class="page-heading"><div><p class="eyebrow">MY JOURNEY SO FAR</p><h2>Resume<span>.</span></h2></div><span class="heading-mark">02 / 05</span></header>
+          <section class="section-block">
+            <div class="section-title"><span class="section-kicker">01</span><h3>Education</h3></div>
+            <div class="timeline">
+              <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-meta">BE · COMPUTER SCIENCE & ENGINEERING · 2026</div><h4>Angadi Institute of Technology and Management</h4><p class="timeline-place">Belagavi, Karnataka</p><p>CGPA: 8.26</p></div>
+            </div>
+          </section>
+          <section class="section-block">
+            <div class="section-title"><span class="section-kicker">02</span><h3>Training</h3></div>
+            <div class="timeline">
+              <div class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-meta">PYTHON FULL STACK TRAINEE · TRAINING COMPLETED MAY 2026</div><h4>Python Full Stack Trainee <span class="muted">· DHEE Coding Lab / Unit of Prodhee Technologies Pvt. Ltd.</span></h4><p>Completed a Python full-stack training programme covering Python, HTML, CSS, JavaScript and SQL, with practical development exercises.</p></div>
+            </div>
+          </section>
+          <section class="section-block">
+            <div class="section-title"><span class="section-kicker">03</span><h3>Hackathons & Achievements</h3></div>
+            <div class="achievement-grid">
+              <div class="achievement-card reveal"><span class="achievement-type">2ND PLACE · WEB DEVELOPMENT</span><h4>TCE Hackfinity 2025</h4><p>Recognised at the hackathon held in Gadag.</p></div>
+              <div class="achievement-card reveal"><span class="achievement-type">1ST PLACE · IDEA PITCHING</span><h4>AITM Ideathon 2025</h4><p>Presented an idea for a farmer-to-customer web marketplace.</p></div>
+              <div class="achievement-card reveal"><span class="achievement-type">TOP 10 / 52 TEAMS</span><h4>CodeVault 2025 · MIT Mysore</h4><p>Placed among the top 10 teams in a 24-hour hackathon.</p></div>
+              <div class="achievement-card reveal"><span class="achievement-type">ROUND 2</span><h4>Naukri Young Turks</h4><p>Reached Round 2 and ranked among the top 30,000 participants.</p></div>
+              <div class="achievement-card reveal"><span class="achievement-type">PARTICIPATION</span><h4>Six hackathons</h4><p>Participated in six hackathons, building and presenting ideas with teams.</p></div>
+            </div>
+          </section>
+          <section class="section-block">
+            <div class="section-title"><span class="section-kicker">04</span><h3>Certifications</h3></div>
+            <div class="cert-list">
+              <div class="cert-item reveal"><span class="cert-icon"><i data-lucide="badge-check"></i></span><div><h4>Deloitte Data Analytics Job Simulation</h4><p>Forage</p></div><span class="cert-arrow"><i data-lucide="arrow-up-right"></i></span></div>
+              <div class="cert-item reveal"><span class="cert-icon"><i data-lucide="badge-check"></i></span><div><h4>TCS iON Career Edge – AI Foundation</h4><p>TCS iON</p></div><span class="cert-arrow"><i data-lucide="arrow-up-right"></i></span></div>
+            </div>
+          </section>
+          <p class="resume-note">Add your resume PDF link here when it is ready.</p>
+        </article>
+
+        <!-- PROJECTS -->
+        <article class="page" id="projects">
+          <header class="page-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects<span>.</span></h2></div><span class="heading-mark">03 / 05</span></header>
+          <p class="page-intro">A selection of projects where I’ve applied programming, backend development and data skills to practical problems.</p>
+          <div class="project-grid">
+            <article class="project-card reveal"><div class="project-top"><span class="project-number">01 / FULL STACK</span><span class="project-symbol"><i data-lucide="briefcase-business"></i></span></div><div class="project-visual visual-hire"><i data-lucide="layout-dashboard"></i><span>H I R E F L O W</span></div><h3>HireFlow</h3><p>A recruitment and job management platform with job listing, search and management functionality.</p><div class="tag-list"><span>Django</span><span>Python</span><span>PostgreSQL</span><span>REST API</span></div><div class="project-links"><a href="https://github.com/yourusername/HireFlow" target="_blank" rel="noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-number">02 / DATA VISUALISATION</span><span class="project-symbol"><i data-lucide="chart-no-axes-combined"></i></span></div><div class="project-visual visual-github"><i data-lucide="git-branch"></i><span>REPOSITORY INSIGHTS</span><div class="mini-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div><h3>GitHub Analytics Dashboard</h3><p>Analyses public GitHub repositories and visualises commit history, contributor activity and repository insights.</p><div class="tag-list"><span>Django</span><span>D3.js</span><span>GitPython</span><span>JavaScript</span></div><div class="project-links"><a href="https://github.com/yourusername/GitHubVisualization" target="_blank" rel="noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-number">03 / MACHINE LEARNING</span><span class="project-symbol"><i data-lucide="shield-check"></i></span></div><div class="project-visual visual-spam"><i data-lucide="mail-check"></i><span>SPAM DETECTION</span><div class="scan-line"></div></div><h3>Spam Email Detection</h3><p>A machine learning application that classifies emails using TF-IDF and Logistic Regression, with batch processing support.</p><div class="tag-list"><span>Python</span><span>Scikit-learn</span><span>TF-IDF</span><span>Streamlit</span></div><div class="project-links"><a href="https://github.com/yourusername/Spam_Email_Detection" target="_blank" rel="noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a></div></article>
+          </div>
+          <p class="small-note">Replace the sample GitHub URLs with your actual repository links. Add live demo links when deployed.</p>
+        </article>
+
+        <!-- SKILLS -->
+        <article class="page" id="skills">
+          <header class="page-heading"><div><p class="eyebrow">TOOLS OF THE TRADE</p><h2>Skills<span>.</span></h2></div><span class="heading-mark">04 / 05</span></header>
+          <p class="page-intro">Technologies and tools I’ve used while learning, building projects and practising development.</p>
+          <div class="skill-groups">
+            <section class="skill-group reveal"><div class="skill-heading"><i data-lucide="terminal"></i><h3>Programming & Querying</h3></div><div class="skill-pills"><span>Python</span><span>JavaScript</span><span>SQL</span></div></section>
+            <section class="skill-group reveal"><div class="skill-heading"><i data-lucide="panels-top-left"></i><h3>Web Technologies</h3></div><div class="skill-pills"><span>HTML5</span><span>CSS3</span></div></section>
+            <section class="skill-group reveal"><div class="skill-heading"><i data-lucide="blocks"></i><h3>Frameworks & Libraries</h3></div><div class="skill-pills"><span>Django</span><span>Streamlit</span><span>D3.js</span></div></section>
+            <section class="skill-group reveal"><div class="skill-heading"><i data-lucide="wrench"></i><h3>Tools & Version Control</h3></div><div class="skill-pills"><span>VS Code</span><span>Git</span><span>GitHub</span></div></section>
+            <section class="skill-group reveal"><div class="skill-heading"><i data-lucide="network"></i><h3>Core Concepts</h3></div><div class="skill-pills"><span>REST APIs</span><span>Database Management</span><span>Computer Networks</span><span>Data Structures & Algorithms</span></div></section>
+          </div>
+        </article>
+
+        <!-- CONTACT -->
+        <article class="page" id="contact">
+          <header class="page-heading"><div><p class="eyebrow">HAVE AN OPPORTUNITY?</p><h2>Let's connect<span>.</span></h2></div><span class="heading-mark">05 / 05</span></header>
+          <div class="contact-intro reveal"><p class="intro-lead">I’m looking for my first opportunity to contribute, learn and grow.</p><p>If you’re hiring for an entry-level software development, Python full-stack or data analyst role, I’d be happy to connect.</p></div>
+          <div class="contact-cards">
+            <a class="contact-card reveal" href="mailto:your.email@example.com"><span><i data-lucide="mail"></i></span><div><small>EMAIL ME</small><strong>your.email@example.com</strong></div><i data-lucide="arrow-up-right"></i></a>
+            <a class="contact-card reveal" href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noreferrer"><span><i data-lucide="linkedin"></i></span><div><small>CONNECT ON LINKEDIN</small><strong>LinkedIn profile</strong></div><i data-lucide="arrow-up-right"></i></a>
+            <a class="contact-card reveal" href="https://github.com/yourusername" target="_blank" rel="noreferrer"><span><i data-lucide="github"></i></span><div><small>EXPLORE MY CODE</small><strong>GitHub profile</strong></div><i data-lucide="arrow-up-right"></i></a>
+          </div>
+          <div class="availability reveal"><span class="status-dot"></span><div><strong>Available for entry-level opportunities</strong><p>Bengaluru, India · Open to suitable roles</p></div></div>
+        </article>
+      </div>
+      <footer class="footer"><span>© <span id="year"></span> Your Name</span><span>Designed & built with care.</span></footer>
+    </section>
+  </main>
+</body>
+</html>
