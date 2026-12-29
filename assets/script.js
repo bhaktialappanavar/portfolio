@@ -51,3 +51,60 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   revealVisibleItems();
 });
+
+
+// CONTACT FORM SUBMISSION
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        const submitButton = document.getElementById("submit-btn");
+        const statusMessage = document.getElementById("form-status");
+
+        submitButton.disabled = true;
+        submitButton.querySelector("span").textContent = "Sending...";
+
+        statusMessage.textContent = "";
+
+        try {
+
+            const response = await fetch(contactForm.action, {
+                method: "POST",
+                body: new FormData(contactForm),
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            if (response.ok) {
+
+                statusMessage.textContent = "Message sent successfully!";
+                statusMessage.style.color = "#4ade80";
+
+                contactForm.reset();
+
+            } else {
+
+                statusMessage.textContent = "Unable to send your message. Please try again.";
+                statusMessage.style.color = "#f87171";
+
+            }
+
+        } catch (error) {
+
+            statusMessage.textContent = "Something went wrong. Please try again.";
+            statusMessage.style.color = "#f87171";
+
+        }
+
+        submitButton.disabled = false;
+        submitButton.querySelector("span").textContent = "Send Message";
+
+    });
+
+}

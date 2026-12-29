@@ -1059,79 +1059,126 @@ button {
 }
 
 
+
 /* =========================================
-   20. CONTACT SECTION
+   CONTACT SECTION
 ========================================= */
 
-.contact-intro {
-    padding: 24px 25px;
-
+.contact-map {
+    margin: 25px 0;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
     border: 1px solid var(--line);
-    border-radius: 13px;
-
-    background: linear-gradient(130deg, #222329, #1b1c21);
-
-    margin-bottom: 19px;
 }
 
-.contact-cards {
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 300px;
+    border: none;
+}
+
+/* Contact Form */
+
+.contact-form {
+    margin-top: 30px;
+}
+
+.form-title {
+    margin-bottom: 20px;
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-wrapper {
     display: grid;
-    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
 }
 
-.contact-card {
+.form-input {
+    width: 100%;
+    padding: 15px 18px;
+    color: var(--text);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.form-input::placeholder {
+    color: var(--muted);
+}
+
+.form-input:focus {
+    border-color: var(--accent);
+}
+
+textarea.form-input {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Send Message Button */
+
+.form-btn {
     display: flex;
     align-items: center;
-    gap: 13px;
-
-    padding: 16px;
-
-    border: 1px solid var(--line);
-    background: var(--card);
-    border-radius: 11px;
-
-    transition: border-color 0.2s, transform 0.2s;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+    padding: 14px 24px;
+    color: var(--bg);
+    background: var(--accent);
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
-.contact-card:hover {
-    border-color: #766344;
-    transform: translateX(3px);
+.form-btn:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
 }
 
-.contact-card > span {
-    width: 40px;
-    height: 40px;
-
-    border-radius: 9px;
-    background: #302a20;
-    color: var(--accent);
-
-    display: grid;
-    place-items: center;
+.form-btn svg {
+    width: 18px;
+    height: 18px;
 }
 
-.contact-card > span svg {
-    width: 19px;
+/* Mobile Responsive */
+
+@media (max-width: 760px) {
+
+    .contact-map iframe {
+        height: 220px;
+    }
+
+    .input-wrapper {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .form-btn {
+        width: 100%;
+    }
+
 }
 
-.contact-card div {
-    flex: 1;
-    display: grid;
-}
-
-.contact-card strong {
-    font-size: 15px;
-    font-weight: 500;
-}
-
-.contact-card > svg {
-    width: 17px;
-    color: var(--soft);
-}
-
-.availability {
-    margin-top: 18px;
-}
 
 
 /* =========================================
@@ -1465,4 +1512,15 @@ button {
         opacity: 1;
         transform: none;
     }
+}
+
+#form-status {
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
